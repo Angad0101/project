@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+
+
+# Private files
+secrets.json
+credentials.json
+
+# Logs
+*.log
